@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What's For Dinner</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="container header-content">
+      <div class="logo">
+        <span class="logo-icon"><i class="fa-solid fa-utensils"></i></span>
+        <div>
+          <h2>What's For Dinner</h2>
+          <p>Your daily meal inspiration</p>
+        </div>
+      </div>
+      <div class="header-icons">
+        <i class="fa-solid fa-bookmark"></i>
+        <i class="fa-solid fa-clock-rotate-left"></i>
+        <i class="fa-solid fa-gear"></i>
+        <i class="fa-solid fa-circle-user"></i>
+      </div>
+    </div>
+  </header>
+
+  <main class="container card">
+    <section class="meal-image">
+      <img id="image" src="" alt="">
+      <div class="rating">
+        <i class="fa-solid fa-star"></i>
+        <b id="rating"></b>
+        <span id="reviews"></span>
+      </div>
+      <div class="info">
+        <div><i class="fa-solid fa-clock orange"></i><p>Prep Time</p><b id="prep"></b></div>
+        <div><i class="fa-solid fa-fire-burner red"></i><p>Cook Time</p><b id="cook"></b></div>
+        <div><i class="fa-solid fa-users blue"></i><p>Servings</p><b id="servings"></b></div>
+      </div>
+    </section>
+
+    <section class="details">
+      <span class="badge green" id="level"></span>
+      <span class="badge light-blue" id="country"></span>
+
+      <div class="title-row">
+        <div>
+          <h1 id="name"></h1>
+          <p id="description"></p>
+        </div>
+        <div class="actions">
+          <button id="saveBtn" aria-label="Save"><i class="fa-solid fa-bookmark"></i></button>
+          <button aria-label="Share"><i class="fa-solid fa-share-nodes"></i></button>
+        </div>
+      </div>
+
+      <nav class="tabs">
+        <button class="tab active" onclick="showTab('ingredients', this)"><i class="fa-solid fa-list-check"></i> Ingredients</button>
+        <button class="tab" onclick="showTab('instructions', this)"><i class="fa-solid fa-book-open"></i> Instructions</button>
+        <button class="tab" onclick="showTab('nutrition', this)"><i class="fa-solid fa-chart-pie"></i> Nutrition</button>
+        <button class="tab" onclick="showTab('tips', this)"><i class="fa-solid fa-lightbulb"></i> Chef's Tips</button>
+      </nav>
+
+      <div id="content"></div>
+
+      <button class="another-btn" onclick="getRandomMeal()">
+        <i class="fa-solid fa-rotate"></i> Try Another Recipe
+      </button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
